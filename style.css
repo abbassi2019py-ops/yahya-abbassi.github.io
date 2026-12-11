@@ -1,7 +1,7 @@
 
-/* =================================
-   1. GENERAL CONFIGURATION
-================================= */
+/* =========================================
+   1. COULEURS ET CONFIGURATION GÉNÉRALE
+========================================= */
 
 :root {
     --navy: #101f33;
@@ -23,7 +23,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 85px;
+    scroll-padding-top: 90px;
 }
 
 body {
@@ -35,30 +35,33 @@ body {
 
 a {
     text-decoration: none;
+    color: inherit;
 }
 
 
-/* =================================
+/* =========================================
    2. NAVIGATION
-================================= */
+========================================= */
 
 nav {
     position: sticky;
     top: 0;
     z-index: 100;
     background: var(--navy);
-    padding: 17px 7%;
+    padding: 16px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
     border-bottom: 2px solid var(--steel);
 }
 
 .logo {
     color: white;
-    font-size: 24px;
+    font-size: 23px;
     font-weight: bold;
     letter-spacing: 1px;
+    white-space: nowrap;
 }
 
 .logo span {
@@ -69,7 +72,7 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    gap: 22px;
 }
 
 .nav-links a {
@@ -85,23 +88,34 @@ nav {
 .nav-button {
     color: white;
     border: 1px solid var(--light-blue);
-    padding: 8px 15px;
+    padding: 8px 14px;
     border-radius: 4px;
     font-size: 13px;
+    white-space: nowrap;
 }
 
 
-/* =================================
-   3. HERO SECTION
-================================= */
+/* =========================================
+   3. HERO / ACCUEIL
+========================================= */
 
 header {
     position: relative;
     overflow: hidden;
     background-color: var(--navy);
+
+    /* Fond quadrillé style plan technique */
     background-image:
-        linear-gradient(rgba(112,184,229,0.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(112,184,229,0.06) 1px, transparent 1px);
+        linear-gradient(
+            rgba(112,184,229,0.06) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(112,184,229,0.06) 1px,
+            transparent 1px
+        );
+
     background-size: 35px 35px;
 
     color: white;
@@ -170,7 +184,7 @@ header h2 {
 }
 
 .secondary-button {
-    border: 1px solid #70b8e5;
+    border: 1px solid var(--light-blue);
     color: white;
 }
 
@@ -184,13 +198,13 @@ header h2 {
     right: 7%;
     font-size: 10px;
     letter-spacing: 3px;
-    color: #718da8;
+    color: #8ca5bc;
 }
 
 
-/* =================================
-   4. DASHBOARD
-================================= */
+/* =========================================
+   4. DASHBOARD / CHIFFRES CLÉS
+========================================= */
 
 .dashboard {
     max-width: 1150px;
@@ -234,9 +248,9 @@ header h2 {
 }
 
 
-/* =================================
-   5. GENERAL SECTIONS
-================================= */
+/* =========================================
+   5. SECTIONS GÉNÉRALES
+========================================= */
 
 .section {
     max-width: 1150px;
@@ -266,9 +280,9 @@ header h2 {
 }
 
 
-/* =================================
-   6. ABOUT
-================================= */
+/* =========================================
+   6. PROFIL
+========================================= */
 
 .about-content {
     display: grid;
@@ -298,10 +312,20 @@ header h2 {
     font-size: 14px;
 }
 
+/* Photo de profil */
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 3px solid var(--blue);
+}
 
-/* =================================
-   7. SOFTWARE SKILLS
-================================= */
+
+/* =========================================
+   7. LOGOS DES LOGICIELS
+========================================= */
 
 .software-grid {
     display: grid;
@@ -310,6 +334,7 @@ header h2 {
 }
 
 .software-card {
+    display: block;
     padding: 25px;
     border: 1px solid var(--border);
     background: #fafcfd;
@@ -324,33 +349,50 @@ header h2 {
     box-shadow: 0 6px 15px rgba(16,31,51,0.08);
 }
 
+/* Cadre réservé au vrai logo */
 .software-icon {
-    width: 55px;
-    height: 55px;
+    width: 65px;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #e3edf5;
-    color: var(--steel);
-    border: 1px solid #c9d9e7;
-    font-size: 13px;
-    font-weight: bold;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
     margin-bottom: 15px;
+}
+
+/* Image du logo */
+.software-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .software-card h3 {
     font-size: 16px;
+    color: var(--navy);
 }
 
 .software-card p {
     color: var(--muted);
     font-size: 12px;
+    margin-top: 5px;
+}
+
+.software-link {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    margin-top: 12px;
+    font-weight: bold;
 }
 
 
-/* =================================
-   8. EXPERIENCE TIMELINE
-================================= */
+/* =========================================
+   8. EXPÉRIENCE / TIMELINE
+========================================= */
 
 .timeline {
     border-left: 2px solid #b9d1e4;
@@ -399,9 +441,9 @@ header h2 {
 }
 
 
-/* =================================
-   9. PROJECT GALLERY
-================================= */
+/* =========================================
+   9. PROJETS TECHNIQUES
+========================================= */
 
 .project-grid {
     display: grid;
@@ -410,7 +452,7 @@ header h2 {
 }
 
 .project-card {
-    padding: 30px;
+    padding: 20px;
     border: 1px solid var(--border);
     background: #fafcfd;
     transition: 0.3s;
@@ -420,6 +462,18 @@ header h2 {
 .project-card:hover {
     border-color: var(--blue);
     box-shadow: 0 7px 20px rgba(16,31,51,0.07);
+    transform: translateY(-3px);
+}
+
+/* Image du projet */
+.project-image {
+    width: 100%;
+    height: 220px;
+    display: block;
+    object-fit: cover;
+    background: #e9eef2;
+    border: 1px solid var(--border);
+    margin-bottom: 20px;
 }
 
 .project-category {
@@ -439,18 +493,26 @@ header h2 {
     font-size: 13px;
 }
 
-.project-card a {
-    display: inline-block;
-    color: var(--blue);
+/* Étiquettes des logiciels et techniques */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     margin-top: 18px;
-    font-size: 13px;
-    font-weight: bold;
+}
+
+.project-tags span {
+    background: #e3edf5;
+    color: var(--steel);
+    padding: 5px 9px;
+    font-size: 11px;
+    border-radius: 3px;
 }
 
 
-/* =================================
+/* =========================================
    10. CONTACT
-================================= */
+========================================= */
 
 .contact-section {
     background: var(--navy);
@@ -467,10 +529,26 @@ header h2 {
     margin-bottom: 25px;
 }
 
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
 
-/* =================================
+.social-links a {
+    color: #dce7f0;
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    color: var(--light-blue);
+}
+
+
+/* =========================================
    11. FOOTER
-================================= */
+========================================= */
 
 footer {
     background: #0a1727;
@@ -481,19 +559,20 @@ footer {
 }
 
 
-/* =================================
-   12. RESPONSIVE DESIGN
-================================= */
+/* =========================================
+   12. RESPONSIVE : TABLETTES
+========================================= */
 
 @media (max-width: 850px) {
 
     nav {
         flex-wrap: wrap;
-        gap: 15px;
+        justify-content: center;
     }
 
     .nav-links {
         flex-wrap: wrap;
+        justify-content: center;
         gap: 15px;
     }
 
@@ -504,16 +583,23 @@ footer {
     .software-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
+
+
+/* =========================================
+   13. RESPONSIVE : TÉLÉPHONES
+========================================= */
 
 @media (max-width: 600px) {
 
     nav {
         flex-direction: column;
+        padding: 15px;
     }
 
     .nav-links {
-        justify-content: center;
+        gap: 12px;
     }
 
     header {
@@ -532,7 +618,16 @@ footer {
         padding: 30px 22px;
     }
 
+    .project-image {
+        height: 190px;
+    }
+
     .hero-label {
         font-size: 8px;
     }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+
 }
