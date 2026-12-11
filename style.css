@@ -6,48 +6,130 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #f3f5f7;
     color: #202b38;
+    line-height: 1.7;
 }
 
-/* HEADER */
+/* NAVIGATION */
+nav {
+    background: #101f33;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #58a6d9;
+}
+
+/* ACCUEIL */
 header {
     background: #101f33;
     color: white;
     text-align: center;
-    padding: 80px 20px;
+    padding: 110px 20px;
+}
+
+.subtitle {
+    color: #58a6d9;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
 }
 
 header h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
+    font-size: 52px;
+    margin-bottom: 10px;
 }
 
 header h2 {
     color: #58a6d9;
-    margin-bottom: 12px;
+    font-size: 26px;
 }
 
-header p {
+.description {
+    margin: 25px auto;
     color: #d5dce5;
 }
 
-/* MAIN */
-main {
-    max-width: 1000px;
-    margin: 50px auto;
-    padding: 40px;
-    background: white;
-    border-radius: 12px;
+.button {
+    display: inline-block;
+    background: #2878b5;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
 }
 
-main h2 {
+/* SECTIONS */
+section {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 10px;
+}
+
+section h2 {
     color: #173c60;
     margin-bottom: 20px;
+    border-left: 4px solid #2878b5;
+    padding-left: 15px;
 }
 
-main p {
-    line-height: 1.8;
+/* FOOTER */
+footer {
+    background: #101f33;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 25px;
+    }
 }
