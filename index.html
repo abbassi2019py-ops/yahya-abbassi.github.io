@@ -6,91 +6,331 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Yahya Abbassi | Portfolio</title>
+    <title>Yahya Abbassi | Mechanical Engineering</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <nav>
-        <div class="logo">YA.</div>
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home" class="logo">YA. <span>ENGINEERING</span></a>
 
-        <ul>
-            <li><a href="#accueil">Accueil</a></li>
-            <li><a href="#profil">Profil</a></li>
-            <li><a href="#experiences">Expériences</a></li>
-            <li><a href="#projets">Projets</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <div class="nav-links">
+        <a href="#about">Profil</a>
+        <a href="#skills">Compétences</a>
+        <a href="#experience">Expériences</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+    </div>
 
-    <!-- ACCUEIL -->
-    <header id="accueil">
+    <a href="#contact" class="nav-button">Me contacter</a>
+</nav>
 
-        <p class="subtitle">PORTFOLIO PROFESSIONNEL · 2026</p>
 
-        <h1>YAHYA ABBASSI</h1>
+<!-- HERO -->
+<header id="home">
 
-        <h2>Ingénieur mécanique</h2>
+    <div class="hero-content">
 
-        <p class="description">
-            Conception mécanique · Développement produit
-            · Simulation numérique · R&D
+        <p class="eyebrow">MECHANICAL ENGINEERING · PORTFOLIO 2026</p>
+
+        <h1>YAHYA <span>ABBASSI</span></h1>
+
+        <h2>Ingénieur en conception et simulation mécanique</h2>
+
+        <p class="hero-description">
+            Développement mécanique · Conception industrielle
+            · Simulation numérique · Recherche & Développement
         </p>
 
-        <a href="#projets" class="button">
-            Découvrir mes projets
+        <div class="hero-actions">
+            <a href="#projects" class="primary-button">
+                Découvrir mes projets
+            </a>
+
+            <a href="#about" class="secondary-button">
+                Mon parcours
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-label">
+        ENGINEERING / DESIGN / DEVELOPMENT
+    </div>
+
+</header>
+
+
+<!-- KEY FIGURES -->
+<section class="dashboard">
+
+    <div class="stat-card">
+        <span class="stat-number">1,5 an</span>
+        <h3>Expérience professionnelle</h3>
+        <p>Développement mécanique automobile</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-number">04</span>
+        <h3>Projets techniques</h3>
+        <p>Conception, calcul et R&D</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-number">06+</span>
+        <h3>Outils techniques</h3>
+        <p>CAO, simulation et programmation</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-number">Bac+5</span>
+        <h3>Formation</h3>
+        <p>ENSEM Casablanca · INSA Rennes</p>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+    <p class="section-number">01 / PROFILE</p>
+
+    <h2>À propos de moi</h2>
+
+    <div class="about-content">
+
+        <div>
+            <p>
+                Ingénieur en conception et simulation mécanique,
+                diplômé de l'ENSEM Casablanca et titulaire d'un
+                Master 2 Matériaux et Mécanique de l'INSA Rennes.
+            </p>
+
+            <p>
+                Mon parcours combine une expérience en développement
+                mécanique automobile chez Capgemini Engineering,
+                des travaux de conception industrielle et une
+                expérience en recherche expérimentale.
+            </p>
+        </div>
+
+        <div class="about-focus">
+            <h3>DOMAINES D'INTERVENTION</h3>
+            <ul>
+                <li>Conception mécanique</li>
+                <li>Développement produit</li>
+                <li>Dessin technique</li>
+                <li>Simulation numérique</li>
+                <li>Recherche expérimentale</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+
+    <p class="section-number">02 / TECHNICAL EXPERTISE</p>
+
+    <h2>Logiciels & compétences</h2>
+
+    <p class="section-intro">
+        Sélectionnez un outil pour accéder aux réalisations associées.
+    </p>
+
+    <div class="software-grid">
+
+        <a href="#project-reducer" class="software-card">
+            <span class="software-icon">CATIA</span>
+            <h3>CATIA V5 / V6</h3>
+            <p>Modélisation 3D · Assemblages · Mise en plan</p>
         </a>
 
-    </header>
+        <a href="#project-simulation" class="software-card">
+            <span class="software-icon">FEA</span>
+            <h3>Abaqus</h3>
+            <p>Calcul statique · Simulation mécanique</p>
+        </a>
 
-    <!-- PROFIL -->
-    <section id="profil">
+        <a href="#project-reducer" class="software-card">
+            <span class="software-icon">SW</span>
+            <h3>SolidWorks</h3>
+            <p>Conception et modélisation 3D</p>
+        </a>
 
-        <h2>À propos de moi</h2>
+        <a href="#project-jesa" class="software-card">
+            <span class="software-icon">CAD</span>
+            <h3>AutoCAD</h3>
+            <p>Dessin technique 2D</p>
+        </a>
 
-        <p>
-            Ingénieur en conception et simulation mécanique,
-            diplômé de l'ENSEM Casablanca et titulaire d'un
-            Master 2 Matériaux et Mécanique de l'INSA Rennes.
-        </p>
+        <a href="#project-ipr" class="software-card">
+            <span class="software-icon">PY</span>
+            <h3>Python</h3>
+            <p>NumPy · Pandas · SciPy</p>
+        </a>
 
-    </section>
+        <a href="#project-ipr" class="software-card">
+            <span class="software-icon">MAT</span>
+            <h3>MATLAB</h3>
+            <p>Analyse et traitement de données</p>
+        </a>
 
-    <!-- EXPERIENCES -->
-    <section id="experiences">
+    </div>
 
-        <h2>Expériences professionnelles</h2>
+</section>
 
-        <p>Capgemini Engineering · Développement mécanique</p>
-        <p>JESA · Conception d'un réseau industriel</p>
-        <p>Institut de Physique de Rennes · R&D expérimentale</p>
 
-    </section>
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
 
-    <!-- PROJETS -->
-    <section id="projets">
+    <p class="section-number">03 / PROFESSIONAL JOURNEY</p>
 
-        <h2>Projets techniques</h2>
+    <h2>Expériences professionnelles</h2>
 
-        <p>Mes projets de conception, de simulation et de recherche.</p>
+    <div class="timeline">
 
-    </section>
+        <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <div>
+                <h3>Institut de Physique de Rennes</h3>
+                <h4>Projet de fin d'études · Recherche expérimentale</h4>
+                <p>
+                    Étude des écoulements granulaires confinés,
+                    expérimentation et traitement de données.
+                </p>
+            </div>
+        </article>
 
-    <!-- CONTACT -->
-    <section id="contact">
+        <article class="timeline-item">
+            <span class="timeline-date">2023 – 2025</span>
+            <div>
+                <h3>Capgemini Engineering · Stellantis</h3>
+                <h4>Chargé de développement mécanique</h4>
+                <p>
+                    Développement de composants de commande
+                    de boîte de vitesses automatique, gestion
+                    des évolutions techniques et suivi fournisseurs.
+                </p>
+            </div>
+        </article>
 
-        <h2>Contact</h2>
+        <article class="timeline-item">
+            <span class="timeline-date">PFE</span>
+            <div>
+                <h3>JESA</h3>
+                <h4>Conception d'un réseau industriel</h4>
+                <p>
+                    Étude d'un réseau de distribution d'eau de mer
+                    pour une station de dessalement.
+                </p>
+            </div>
+        </article>
 
-        <p>Retrouvez-moi sur LinkedIn.</p>
+    </div>
 
-    </section>
+</section>
 
-    <footer>
-        <p>© 2026 Yahya Abbassi · Portfolio d'ingénieur mécanique</p>
-    </footer>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+
+    <p class="section-number">04 / ENGINEERING PROJECTS</p>
+
+    <h2>Projets techniques</h2>
+
+    <p class="section-intro">
+        Une sélection de travaux en conception mécanique,
+        développement industriel et recherche.
+    </p>
+
+    <div class="project-grid">
+
+        <article class="project-card" id="project-reducer">
+            <span class="project-category">MECHANICAL DESIGN</span>
+            <h3>Réducteur mécanique</h3>
+            <p>
+                Conception 3D, assemblage mécanique et
+                réalisation de dessins techniques.
+            </p>
+            <a href="#contact">Voir le projet →</a>
+        </article>
+
+        <article class="project-card" id="project-engine">
+            <span class="project-category">AUTOMOTIVE ENGINEERING</span>
+            <h3>Moteur thermique</h3>
+            <p>
+                Étude de l'architecture et conception
+                des composants du moteur.
+            </p>
+            <a href="#contact">Voir le projet →</a>
+        </article>
+
+        <article class="project-card" id="project-jesa">
+            <span class="project-category">INDUSTRIAL DESIGN</span>
+            <h3>Réseau d'eau de mer · JESA</h3>
+            <p>
+                Routage 3D, dimensionnement hydraulique
+                et vérification de tuyauteries PRV.
+            </p>
+            <a href="#contact">Voir le projet →</a>
+        </article>
+
+        <article class="project-card" id="project-ipr">
+            <span class="project-category">RESEARCH & DEVELOPMENT</span>
+            <h3>Écoulements granulaires · IPR</h3>
+            <p>
+                Dispositif expérimental, traitement d'images
+                et analyse de données.
+            </p>
+            <a href="#contact">Voir le projet →</a>
+        </article>
+
+        <article class="project-card" id="project-simulation">
+            <span class="project-category">NUMERICAL SIMULATION</span>
+            <h3>Simulation mécanique</h3>
+            <p>
+                Présentation des travaux de calcul et
+                de simulation réalisés avec Abaqus.
+            </p>
+            <a href="#contact">Voir les travaux →</a>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+
+    <p class="section-number">05 / CONTACT</p>
+
+    <h2>Construisons ensemble</h2>
+
+    <p>
+        Vous souhaitez échanger sur mon parcours,
+        mes compétences ou une opportunité professionnelle ?
+    </p>
+
+    <a href="mailto:TON-EMAIL" class="primary-button">
+        Me contacter
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>Yahya Abbassi · Mechanical Engineering Portfolio · 2026</p>
+</footer>
 
 </body>
 </html>
