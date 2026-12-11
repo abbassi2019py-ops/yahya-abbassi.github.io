@@ -1,5 +1,20 @@
 
-/* GENERAL */
+/* =================================
+   1. GENERAL CONFIGURATION
+================================= */
+
+:root {
+    --navy: #101f33;
+    --steel: #24496a;
+    --blue: #2878b5;
+    --light-blue: #70b8e5;
+    --background: #e9eef2;
+    --white: #ffffff;
+    --text: #263445;
+    --muted: #718096;
+    --border: #dce4eb;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -8,128 +23,516 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #f3f5f7;
-    color: #202b38;
+    background: var(--background);
+    color: var(--text);
     line-height: 1.7;
 }
 
-/* NAVIGATION */
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   2. NAVIGATION
+================================= */
+
 nav {
-    background: #101f33;
-    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--navy);
+    padding: 17px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 2px solid var(--steel);
 }
 
 .logo {
     color: white;
-    font-size: 26px;
+    font-size: 24px;
     font-weight: bold;
+    letter-spacing: 1px;
 }
 
-nav ul {
+.logo span {
+    color: var(--light-blue);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
     display: flex;
-    list-style: none;
-    gap: 30px;
+    gap: 25px;
 }
 
-nav a {
+.nav-links a {
+    color: #dce7f0;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--light-blue);
+}
+
+.nav-button {
     color: white;
-    text-decoration: none;
-    font-size: 14px;
+    border: 1px solid var(--light-blue);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 13px;
 }
 
-nav a:hover {
-    color: #58a6d9;
-}
 
-/* ACCUEIL */
+/* =================================
+   3. HERO SECTION
+================================= */
+
 header {
-    background: #101f33;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--navy);
+    background-image:
+        linear-gradient(rgba(112,184,229,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(112,184,229,0.06) 1px, transparent 1px);
+    background-size: 35px 35px;
+
     color: white;
-    text-align: center;
-    padding: 110px 20px;
+    padding: 115px 8% 125px;
 }
 
-.subtitle {
-    color: #58a6d9;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
+.hero-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--light-blue);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
 }
 
 header h1 {
-    font-size: 52px;
-    margin-bottom: 10px;
+    font-size: clamp(38px, 6vw, 65px);
+    letter-spacing: 3px;
+    line-height: 1.2;
+}
+
+header h1 span {
+    color: var(--light-blue);
 }
 
 header h2 {
-    color: #58a6d9;
-    font-size: 26px;
+    color: #dce7f0;
+    font-size: clamp(18px, 3vw, 25px);
+    font-weight: normal;
+    margin-top: 18px;
 }
 
-.description {
-    margin: 25px auto;
-    color: #d5dce5;
+.hero-description {
+    max-width: 650px;
+    color: #b9c9d8;
+    margin-top: 20px;
 }
 
-.button {
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.primary-button,
+.secondary-button {
     display: inline-block;
-    background: #2878b5;
+    padding: 12px 23px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--blue);
     color: white;
-    padding: 12px 25px;
-    border-radius: 5px;
-    text-decoration: none;
-    margin-top: 15px;
 }
 
-/* SECTIONS */
-section {
-    max-width: 1100px;
-    margin: 35px auto;
-    padding: 45px;
+.primary-button:hover {
+    background: var(--light-blue);
+    color: var(--navy);
+}
+
+.secondary-button {
+    border: 1px solid #70b8e5;
+    color: white;
+}
+
+.secondary-button:hover {
+    background: var(--steel);
+}
+
+.hero-label {
+    position: absolute;
+    bottom: 20px;
+    right: 7%;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #718da8;
+}
+
+
+/* =================================
+   4. DASHBOARD
+================================= */
+
+.dashboard {
+    max-width: 1150px;
+    margin: -35px auto 50px;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.stat-card {
     background: white;
-    border-radius: 10px;
+    padding: 25px 20px;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--blue);
+    box-shadow: 0 5px 15px rgba(16,31,51,0.06);
+    transition: 0.3s;
 }
 
-section h2 {
-    color: #173c60;
-    margin-bottom: 20px;
-    border-left: 4px solid #2878b5;
-    padding-left: 15px;
+.stat-card:hover {
+    transform: translateY(-4px);
 }
 
-/* FOOTER */
-footer {
-    background: #101f33;
+.stat-number {
+    display: block;
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.stat-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* =================================
+   5. GENERAL SECTIONS
+================================= */
+
+.section {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 55px 45px;
+    background: white;
+    border: 1px solid var(--border);
+}
+
+.section-number {
+    color: var(--blue);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.section h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+.section-intro {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   6. ABOUT
+================================= */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+}
+
+.about-focus {
+    background: #f1f5f8;
+    padding: 25px;
+    border-left: 3px solid var(--blue);
+}
+
+.about-focus h3 {
+    font-size: 13px;
+    color: var(--steel);
+    margin-bottom: 15px;
+}
+
+.about-focus ul {
+    list-style: none;
+}
+
+.about-focus li {
+    padding: 7px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+
+/* =================================
+   7. SOFTWARE SKILLS
+================================= */
+
+.software-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.software-card {
+    padding: 25px;
+    border: 1px solid var(--border);
+    background: #fafcfd;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.software-card:hover {
+    border-color: var(--blue);
+    background: #f0f7fc;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(16,31,51,0.08);
+}
+
+.software-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e3edf5;
+    color: var(--steel);
+    border: 1px solid #c9d9e7;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.software-card h3 {
+    font-size: 16px;
+}
+
+.software-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* =================================
+   8. EXPERIENCE TIMELINE
+================================= */
+
+.timeline {
+    border-left: 2px solid #b9d1e4;
+    margin-left: 10px;
+}
+
+.timeline-item {
+    position: relative;
+    padding: 5px 0 35px 30px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 10px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: 2px solid white;
+    outline: 1px solid var(--blue);
+}
+
+.timeline-date {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.timeline-item h3 {
+    color: var(--navy);
+    margin-top: 5px;
+}
+
+.timeline-item h4 {
+    color: var(--steel);
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+/* =================================
+   9. PROJECT GALLERY
+================================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    padding: 30px;
+    border: 1px solid var(--border);
+    background: #fafcfd;
+    transition: 0.3s;
+    scroll-margin-top: 100px;
+}
+
+.project-card:hover {
+    border-color: var(--blue);
+    box-shadow: 0 7px 20px rgba(16,31,51,0.07);
+}
+
+.project-category {
+    color: var(--blue);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    color: var(--navy);
+    margin: 12px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.project-card a {
+    display: inline-block;
+    color: var(--blue);
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   10. CONTACT
+================================= */
+
+.contact-section {
+    background: var(--navy);
     color: white;
     text-align: center;
-    padding: 25px;
 }
 
-/* MOBILE */
-@media (max-width: 700px) {
+.contact-section h2 {
+    color: white;
+}
+
+.contact-section p:not(.section-number) {
+    color: #c1d0df;
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    background: #0a1727;
+    color: #aab9c8;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 850px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .software-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
     nav {
         flex-direction: column;
-        gap: 15px;
     }
 
-    nav ul {
-        flex-wrap: wrap;
+    .nav-links {
         justify-content: center;
-        gap: 15px;
     }
 
-    header h1 {
-        font-size: 34px;
+    header {
+        padding: 75px 22px 90px;
     }
 
-    section {
+    .dashboard,
+    .software-grid,
+    .project-grid,
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
         margin: 20px 12px;
-        padding: 25px;
+        padding: 30px 22px;
+    }
+
+    .hero-label {
+        font-size: 8px;
     }
 }
