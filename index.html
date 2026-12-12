@@ -1,612 +1,572 @@
 
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Yahya Abbassi | Mechanical Engineer</title>
-
-    <meta name="description"
-          content="Portfolio de Yahya Abbassi, ingénieur mécanique spécialisé en conception, développement mécanique et simulation.">
+    <title>Yahya Abbassi | Ingénieur mécanique</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Icônes générales : navigation, contact, etc. -->
+    <!-- Icônes -->
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <img src="images/profile/yahya-abbassi.jpg" alt="Photo de profil de Yahya">
-    <img class="profile-image"
-     src="images/profile/yahya-abbassi.jpg"
-     alt="Photo de profil">
 </head>
 
 <body>
 
-<!-- =========================================
-     NAVIGATION
-========================================= -->
+<!-- NAVIGATION -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="#accueil" class="logo">YA<span>.</span></a>
 
-<nav>
-    <a href="#home" class="logo">
-        YA<span> / ENGINEERING</span>
-    </a>
-
-    <div class="nav-links">
-        <a href="#about">Profil</a>
-        <a href="#skills">Compétences</a>
-        <a href="#experience">Expérience</a>
-        <a href="#projects">Projets</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <!-- Remplacer le lien par ton CV PDF quand il sera prêt -->
-    <a href="documents/cv-yahya-abbassi.pdf"
-       class="nav-button"
-       target="_blank">
-        Mon CV <i class="fa-solid fa-download"></i>
-    </a>
-</nav>
-
-
-<!-- =========================================
-     HERO / PAGE D'ACCUEIL
-========================================= -->
-
-<header id="home">
-
-    <div class="hero-content">
-
-        <p class="eyebrow">
-            PORTFOLIO • INGÉNIERIE MÉCANIQUE
-        </p>
-
-        <h1>
-            YAHYA <span>ABBASSI</span>
-        </h1>
-
-        <h2>
-            Ingénieur en conception et développement mécanique
-        </h2>
-
-        <p class="hero-description">
-            Ingénieur diplômé de l'ENSEM Casablanca et titulaire
-            d'un Master 2 Matériaux et Mécanique, orientation Conception,
-            à l'INSA Rennes.
-            Intéressé par la conception mécanique, le développement produit
-            et la simulation numérique.
-        </p>
-
-        <div class="hero-actions">
-            <a href="#projects" class="primary-button">
-                Découvrir mes projets
-            </a>
-
-            <a href="#contact" class="secondary-button">
-                Me contacter
-            </a>
+        <div class="nav-links">
+            <a href="#profil">Profil</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
         </div>
 
-    </div>
-
-    <div class="hero-label">
-        MECHANICAL DESIGN • ENGINEERING • SIMULATION
-    </div>
-
+        <a href="documents/cv-yahya-abbassi.pdf"
+           class="cv-button" target="_blank">
+            Télécharger CV
+        </a>
+    </nav>
 </header>
 
 
-<!-- =========================================
-     DASHBOARD / CHIFFRES CLÉS
-========================================= -->
+<main>
 
-<section class="dashboard">
+<!-- ACCUEIL -->
+<section id="accueil" class="hero">
+    <div class="container hero-content">
 
-    <div class="stat-card">
-        <span class="stat-number">2</span>
-        <h3>Années d'expérience</h3>
-        <p>ingenieur  mécanique</p>
+        <div class="hero-text">
+            <p class="eyebrow">INGÉNIEUR EN CONCEPTION MÉCANIQUE</p>
+
+            <h1>Yahya <span>Abbassi</span></h1>
+
+            <p class="hero-description">
+                Ingénieur en conception et simulation mécanique,
+                spécialisé dans le développement de produits,
+                la conception mécanique et l'analyse technique.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projets" class="primary-button">
+                    Découvrir mes projets
+                </a>
+
+                <a href="#contact" class="secondary-button">
+                    Me contacter
+                </a>
+            </div>
+        </div>
+
+        <!-- INDICATEURS -->
+        <div class="dashboard">
+
+            <div class="dashboard-card">
+                <span class="dashboard-number">1,5</span>
+                <span>Années d'expérience</span>
+            </div>
+
+            <div class="dashboard-card">
+                <span class="dashboard-number">04</span>
+                <span>Projets techniques</span>
+            </div>
+
+            <div class="dashboard-card">
+                <span class="dashboard-number">06+</span>
+                <span>Outils techniques</span>
+            </div>
+
+            <div class="dashboard-card">
+                <span class="dashboard-number">Bac+5</span>
+                <span>Formation ingénieur</span>
+            </div>
+
+        </div>
     </div>
-
-    <div class="stat-card">
-        <span class="stat-number">40+</span>
-        <h3>Projets principaux</h3>
-        <p>Conception et R&D</p>
-    </div>
-
-    <div class="stat-card">
-        <span class="stat-number">06+</span>
-        <h3>Outils techniques</h3>
-        <p>CAO, calcul et programmation</p>
-    </div>
-
-    <div class="stat-card">
-        <span class="stat-number">BAC+6</span>
-        <h3>Formation ingénieur</h3>
-        <p>ENSEM Casablanca • INSA Rennes</p>
-    </div>
-
 </section>
 
 
-<!-- =========================================
-     PROFIL
-========================================= -->
+<!-- PROFIL -->
+<section id="profil" class="section">
+    <div class="container">
 
-<section id="about" class="section">
+        <div class="profile-layout">
 
-    <p class="section-number">01 / PROFIL</p>
+            <div class="profile-photo">
+                <!-- PHOTO : images/profile/yahya-abbassi.jpg -->
+                <img
+                    src="images/profile/yahya-abbassi.jpg"
+                    alt="Portrait de Yahya Abbassi">
+            </div>
 
-    <h2>À propos de moi</h2>
+            <div class="profile-content">
+                <p class="eyebrow">À PROPOS</p>
 
-    <div class="about-content">
+                <h2>Profil</h2>
 
-        <div>
-            <p>
-                Mon parcours associe une formation en ingénierie mécanique
-                à une expérience en développement produit dans le secteur
-                automobile et à des projets techniques en conception et R&D.
-            </p>
+                <p>
+                    Ingénieur en conception et simulation mécanique,
+                    diplômé de l'ENSEM Casablanca et titulaire d'un
+                    Master 2 Matériaux et Mécanique, orientation
+                    Conception, à l'INSA Rennes.
+                </p>
 
-            <br>
-
-            <p>
-                Chez Capgemini Engineering, j'ai travaillé sur le développement
-                de composants de commande de boîtes de vitesses automatiques,
-                en interaction avec différents métiers et fournisseurs.
-            </p>
-
-            <br>
-
-            <p>
-                Mes projets académiques m'ont également permis de développer
-                mes compétences en conception CAO, dimensionnement,
-                simulation et traitement de données expérimentales.
-            </p>
-        </div>
-
-        <div class="about-focus">
-
-            <!--
-            PHOTO DE PROFIL :
-            Ajouter ton portrait dans :
-            images/profile/yahya-abbassi.jpg
-
-            Puis retirer les commentaires autour de la balise img.
-            -->
-
-            <!--
-            <img
-                src="images/profile/yahya-abbassi.jpg"
-                alt="Portrait de Yahya Abbassi"
-                class="profile-photo">
-            -->
-
-            <h3>DOMAINES D'INTÉRÊT</h3>
-
-            <ul>
-                <li>Conception mécanique</li>
-                <li>Développement produit</li>
-                <li>Dimensionnement mécanique</li>
-                <li>Simulation numérique</li>
-                <li>Recherche et développement</li>
-                <li>Industrialisation et vie série</li>
-            </ul>
+                <p>
+                    Mon parcours combine une expérience en
+                    développement mécanique dans le secteur automobile
+                    et des projets techniques en conception,
+                    simulation et expérimentation.
+                </p>
+            </div>
 
         </div>
-
     </div>
-
 </section>
 
 
-<!-- =========================================
-     COMPÉTENCES LOGICIELLES
-========================================= -->
+<!-- PARCOURS : EXPERIENCE ET FORMATION -->
+<section id="parcours" class="section section-light">
+    <div class="container">
 
-<section id="skills" class="section">
+        <div class="section-header">
+            <p class="eyebrow">MON PARCOURS</p>
+            <h2>Expérience et formation</h2>
+            <p>Mon parcours professionnel et académique.</p>
+        </div>
 
-    <p class="section-number">02 / OUTILS TECHNIQUES</p>
+        <div class="parcours-grid">
 
-    <h2>Logiciels et compétences</h2>
+            <!-- EXPERIENCE -->
+            <div class="parcours-column">
 
-    <p class="section-intro">
-        Les logos ci-dessous seront remplacés par tes fichiers
-        officiels dans le dossier images/logos/.
-    </p>
+                <h3 class="column-title">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Expérience
+                </h3>
 
-    <div class="software-grid">
+                <div class="timeline-item">
+                    <span class="date">Mars 2026 – Juillet 2026</span>
 
-        <!-- LOGO CATIA : images/logos/catia.png -->
-        <a href="#reducteur" class="software-card">
-            <div class="software-icon">
-                <img src="images/logos/catia.png"
-                     alt="Logo CATIA"
-                     loading="lazy">
+                    <h4>Projet de fin d'études – IPR</h4>
+
+                    <p class="institution">
+                        Institut de Physique de Rennes
+                    </p>
+
+                    <p>
+                        Étude expérimentale des écoulements granulaires
+                        confinés entre deux parois.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="date">Décembre 2023 – Mars 2025</span>
+
+                    <h4>Chargé de développement mécanique</h4>
+
+                    <p class="institution">
+                        Capgemini Engineering – Stellantis
+                    </p>
+
+                    <p>
+                        Développement et suivi en vie série de composants
+                        de commande de boîte de vitesses automatique.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="date">Projet de fin d'études</span>
+
+                    <h4>Projet JESA</h4>
+
+                    <p class="institution">
+                        Réseau de distribution d'eau de mer
+                    </p>
+
+                    <p>
+                        Étude et conception d'un réseau de distribution
+                        pour une station de dessalement.
+                    </p>
+                </div>
+
             </div>
-            <h3>CATIA V5 / V6</h3>
-            <p>Conception 3D • Assemblages • Mise en plan</p>
-            <span class="software-link">Voir le projet associé →</span>
-        </a>
 
 
-        <!-- LOGO SOLIDWORKS : images/logos/solidworks.png -->
-        <a href="#reducteur" class="software-card">
-            <div class="software-icon">
-                <img src="images/logos/solidworks.png"
-                     alt="Logo SolidWorks"
-                     loading="lazy">
+            <!-- FORMATION -->
+            <div class="parcours-column">
+
+                <h3 class="column-title">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Formation
+                </h3>
+
+                <div class="timeline-item">
+                    <span class="date">2025 – 2026</span>
+
+                    <h4>Master 2 Matériaux et Mécanique</h4>
+
+                    <p class="institution">
+                        INSA Rennes – Orientation Conception
+                    </p>
+
+                    <p>
+                        Formation en conception mécanique,
+                        mécanique non linéaire et optimisation.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="date">2020 – 2023</span>
+
+                    <h4>Diplôme d'ingénieur</h4>
+
+                    <p class="institution">
+                        ENSEM Casablanca
+                    </p>
+
+                    <p>
+                        Ingénieur en conception et simulation mécanique.
+                    </p>
+                </div>
+
             </div>
-            <h3>SolidWorks</h3>
-            <p>Conception et modélisation mécanique</p>
-            <span class="software-link">Voir les projets →</span>
-        </a>
 
-
-        <!-- LOGO AUTOCAD : images/logos/autocad.png -->
-        <a href="#jesa" class="software-card">
-            <div class="software-icon">
-                <img src="images/logos/autocad.png"
-                     alt="Logo AutoCAD"
-                     loading="lazy">
-            </div>
-            <h3>AutoCAD</h3>
-            <p>Dessin technique 2D • Réseaux</p>
-            <span class="software-link">Voir le projet associé →</span>
-        </a>
-
-
-        <!-- LOGO ABAQUS : images/logos/abaqus.png -->
-        <a href="#reducteur" class="software-card">
-            <div class="software-icon">
-                <img src="images/logos/abaqus.png"
-                     alt="Logo Abaqus"
-                     loading="lazy">
-            </div>
-            <h3>Abaqus</h3>
-            <p>Éléments finis • Calcul mécanique</p>
-            <span class="software-link">Voir les projets →</span>
-        </a>
-
-
-        <!-- LOGO PYTHON : images/logos/python.png -->
-        <a href="#ip r" class="software-card">
-            <div class="software-icon">
-                <img src="images/logos/python.png"
-                     alt="Logo Python"
-                     loading="lazy">
-            </div>
-            <h3>Python</h3>
-            <p>NumPy • Pandas • SciPy • Analyse de données</p>
-            <span class="software-link">Voir le projet associé →</span>
-        </a>
-
-
-        <!-- LOGO MATLAB : images/logos/matlab.png -->
-        <a href="#ip r" class="software-card">
-            <div class="software-icon">
-                <img src="images/logos/matlab.png"
-                     alt="Logo MATLAB"
-                     loading="lazy">
-            </div>
-            <h3>MATLAB</h3>
-            <p>Traitement et analyse de données</p>
-            <span class="software-link">Voir le projet associé →</span>
-        </a>
-
+        </div>
     </div>
-
 </section>
 
 
-<!-- =========================================
-     EXPÉRIENCE PROFESSIONNELLE
-========================================= -->
+<!-- COMPETENCES -->
+<section id="competences" class="section">
+    <div class="container">
 
-<section id="experience" class="section">
-
-    <p class="section-number">03 / PARCOURS</p>
-
-    <h2>Expérience et formation</h2>
-
-    <div class="timeline">
-
-        <div class="timeline-item">
-
-            <span class="timeline-date">MARS 2026 – JUILLET 2026</span>
-
-            <h3>Projet de fin d'études – Institut de Physique de Rennes</h3>
-
-            <h4>R&D expérimentale • Écoulement granulaire confiné</h4>
-
-            <p>
-                Mise en place d'un dispositif expérimental, acquisition
-                et traitement d'images, analyse de données avec Python,
-                MATLAB et ImageJ.
-            </p>
-
+        <div class="section-header">
+            <p class="eyebrow">SAVOIR-FAIRE</p>
+            <h2>Compétences</h2>
+            <p>Mes outils et domaines de compétences techniques.</p>
         </div>
 
+        <div class="competences-grid">
 
-        <div class="timeline-item">
+            <div class="competence-card">
+                <div class="competence-icon">
+                    <i class="fa-solid fa-drafting-compass"></i>
+                </div>
 
-            <span class="timeline-date">DÉCEMBRE 2023 – MARS 2025</span>
+                <h3>Conception mécanique</h3>
 
-            <h3>Capgemini Engineering – Maroc</h3>
+                <p>
+                    CATIA V5/V6, SolidWorks, AutoCAD 2D
+                </p>
+            </div>
 
-            <h4>Chargé de développement mécanique • Stellantis</h4>
 
-            <p>
-                Développement de composants de commande de boîtes
-                de vitesses automatiques, suivi des évolutions techniques,
-                coordination fournisseurs et processus PLM.
-            </p>
+            <div class="competence-card">
+                <div class="competence-icon">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+
+                <h3>Simulation numérique</h3>
+
+                <p>
+                    Abaqus, Cast3M, Robot Structural Analysis
+                </p>
+            </div>
+
+
+            <div class="competence-card">
+                <div class="competence-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <h3>Programmation et traitement</h3>
+
+                <p>
+                    Python, MATLAB, NumPy, Pandas, SciPy
+                </p>
+            </div>
+
+
+            <div class="competence-card">
+                <div class="competence-icon">
+                    <i class="fa-solid fa-industry"></i>
+                </div>
+
+                <h3>Méthodes et industrialisation</h3>
+
+                <p>
+                    AMDEC, APQP, PPAP, PLM, processus ECR/ECO
+                </p>
+            </div>
+
+
+            <div class="competence-card">
+                <div class="competence-icon">
+                    <i class="fa-solid fa-ruler-combined"></i>
+                </div>
+
+                <h3>Dessin industriel</h3>
+
+                <p>
+                    Cotation fonctionnelle, tolérancement,
+                    ajustements, chaînes de cotes et
+                    rédaction technique.
+                </p>
+            </div>
 
         </div>
-
-
-        <div class="timeline-item">
-
-            <span class="timeline-date">PROJET DE FIN D'ÉTUDES</span>
-
-            <h3>JESA – Réseau de distribution d'eau de mer</h3>
-
-            <h4>Conception et dimensionnement</h4>
-
-            <p>
-                Étude d'un réseau de distribution d'eau de mer pour
-                une station de dessalement : routage 2D/3D, contraintes
-                d'encombrement et vérifications mécaniques.
-            </p>
-
-        </div>
-
-
-        <div class="timeline-item">
-
-            <span class="timeline-date">2025 – 2026</span>
-
-            <h3>INSA Rennes</h3>
-
-            <h4>Master 2 Matériaux et Mécanique – Orientation Conception</h4>
-
-            <p>
-                Optimisation mécanique, calcul élastique et élastoplastique,
-                mécanique des fluides et comportement des matériaux.
-            </p>
-
-        </div>
-
-
-        <div class="timeline-item">
-
-            <span class="timeline-date">2020 – 2023</span>
-
-            <h3>ENSEM Casablanca</h3>
-
-            <h4>Ingénieur en conception et simulation mécanique</h4>
-
-            <p>
-                Formation en résistance des matériaux, dimensionnement,
-                matériaux, conception mécanique et simulation.
-            </p>
-
-        </div>
-
     </div>
-
 </section>
 
 
-<!-- =========================================
-     PROJETS TECHNIQUES
-========================================= -->
+<!-- LOGICIELS -->
+<section id="logiciels" class="section section-light">
+    <div class="container">
 
-<section id="projects" class="section">
+        <div class="section-header">
+            <p class="eyebrow">ENVIRONNEMENT TECHNIQUE</p>
+            <h2>Logiciels</h2>
+            <p>Outils utilisés dans mes projets techniques.</p>
+        </div>
 
-    <p class="section-number">04 / RÉALISATIONS</p>
+        <div class="software-grid">
 
-    <h2>Projets techniques</h2>
+            <a href="#reducteur" class="software-card">
+                <div class="software-icon">
+                    <img src="images/logos/catia.png" alt="CATIA">
+                </div>
+                <h3>CATIA V5/V6</h3>
+                <span>Conception 3D</span>
+            </a>
 
-    <p class="section-intro">
-        Sélection de projets académiques et techniques.
-        Les images seront ajoutées progressivement.
-    </p>
+            <a href="#moteur" class="software-card">
+                <div class="software-icon">
+                    <img src="images/logos/solidworks.png" alt="SolidWorks">
+                </div>
+                <h3>SolidWorks</h3>
+                <span>Conception mécanique</span>
+            </a>
 
-    <div class="project-grid">
+            <a href="#jesa" class="software-card">
+                <div class="software-icon">
+                    <img src="images/logos/autocad.png" alt="AutoCAD">
+                </div>
+                <h3>AutoCAD</h3>
+                <span>Dessin 2D</span>
+            </a>
 
+            <a href="#reducteur" class="software-card">
+                <div class="software-icon">
+                    <img src="images/logos/abaqus.png" alt="Abaqus">
+                </div>
+                <h3>Abaqus</h3>
+                <span>Simulation numérique</span>
+            </a>
 
-        <!-- PROJET 1 : RÉDUCTEUR -->
-        <article class="project-card" id="reducteur">
+            <a href="#ipr" class="software-card">
+                <div class="software-icon">
+                    <img src="images/logos/python.png" alt="Python">
+                </div>
+                <h3>Python</h3>
+                <span>Traitement de données</span>
+            </a>
 
-            <!--
-            IMAGE DU RÉDUCTEUR :
-            Ajouter le fichier :
-            images/projects/reducteur-catia.jpg
-            -->
+            <a href="#ipr" class="software-card">
+                <div class="software-icon">
+                    <img src="images/logos/matlab.png" alt="MATLAB">
+                </div>
+                <h3>MATLAB</h3>
+                <span>Analyse de données</span>
+            </a>
 
-            <img
-                src="images/projects/reducteur-catia.jpg"
-                alt="Modèle CAO du réducteur mécanique"
-                class="project-image"
-                loading="lazy">
-
-            <span class="project-category">CONCEPTION MÉCANIQUE</span>
-
-            <h3>Conception d'un réducteur mécanique</h3>
-
-            <p>
-                Conception et modélisation d'un réducteur :
-                pièces mécaniques, assemblage, mise en plan,
-                cotation fonctionnelle et ajustements.
-            </p>
-
-            <div class="project-tags">
-                <span>CATIA V5</span>
-                <span>Assemblage</span>
-                <span>Dessin technique</span>
-            </div>
-
-        </article>
-
-
-        <!-- PROJET 2 : MOTEUR THERMIQUE -->
-        <article class="project-card" id="moteur">
-
-            <!--
-            IMAGE DU MOTEUR :
-            Ajouter le fichier :
-            images/projects/moteur-thermique.jpg
-            -->
-
-            <img
-                src="images/projects/moteur-thermique.jpg"
-                alt="Projet de conception de moteur thermique"
-                class="project-image"
-                loading="lazy">
-
-            <span class="project-category">CONCEPTION / MÉCANIQUE</span>
-
-            <h3>Étude d'un moteur thermique</h3>
-
-            <p>
-                Étude et conception des composants d'un moteur
-                thermique, compréhension de l'architecture et
-                du fonctionnement des systèmes mécaniques.
-            </p>
-
-            <div class="project-tags">
-                <span>CATIA</span>
-                <span>Conception</span>
-                <span>Mécanique</span>
-            </div>
-
-        </article>
-
-
-        <!-- PROJET 3 : JESA -->
-        <article class="project-card" id="jesa">
-
-            <!--
-            IMAGE DU RÉSEAU JESA :
-            Ajouter le fichier :
-            images/projects/reseau-jesa.jpg
-            -->
-
-            <img
-                src="images/projects/reseau-jesa.jpg"
-                alt="Conception du réseau de distribution d'eau de mer"
-                class="project-image"
-                loading="lazy">
-
-            <span class="project-category">DIMENSIONNEMENT / RÉSEAUX</span>
-
-            <h3>Réseau de distribution d'eau de mer</h3>
-
-            <p>
-                Conception du routage d'un réseau de tuyauterie
-                pour une station de dessalement, avec prise en compte
-                des contraintes d'encombrement et vérifications.
-            </p>
-
-            <div class="project-tags">
-                <span>AutoCAD</span>
-                <span>CAESAR II</span>
-                <span>Hydraulique</span>
-            </div>
-
-        </article>
-
-
-        <!-- PROJET 4 : IPR -->
-        <article class="project-card" id="ipr">
-
-            <!--
-            IMAGE DU PROJET IPR :
-            Ajouter le fichier :
-            images/projects/granular-flow.jpg
-            -->
-
-            <img
-                src="images/projects/granular-flow.jpg"
-                alt="Dispositif expérimental d'écoulement granulaire"
-                class="project-image"
-                loading="lazy">
-
-            <span class="project-category">RECHERCHE ET DÉVELOPPEMENT</span>
-
-            <h3>Étude d'un écoulement granulaire confiné</h3>
-
-            <p>
-                Analyse expérimentale d'un écoulement granulaire
-                entre deux parois, traitement d'images et analyse
-                des profils de concentration et de vitesse.
-            </p>
-
-            <div class="project-tags">
-                <span>Python</span>
-                <span>MATLAB</span>
-                <span>ImageJ</span>
-            </div>
-
-        </article>
-
+        </div>
     </div>
-
 </section>
 
 
-<!-- =========================================
-     CONTACT
-========================================= -->
+<!-- PROJETS -->
+<section id="projets" class="section">
+    <div class="container">
 
-<section id="contact" class="section contact-section">
+        <div class="section-header">
+            <p class="eyebrow">RÉALISATIONS</p>
+            <h2>Projets techniques</h2>
+            <p>Une sélection de projets académiques et techniques.</p>
+        </div>
 
-    <p class="section-number">05 / CONTACT</p>
+        <div class="projects-grid">
 
-    <h2>Échangeons sur vos projets</h2>
+            <article class="project-card" id="reducteur">
 
-    <p>
-        Vous recherchez un ingénieur mécanique en conception,
-        développement produit ou R&D ?
-    </p>
+                <!-- IMAGE : images/projects/reducteur-catia.jpg -->
+                <div class="project-image">
+                    <img
+                        src="images/projects/reducteur-catia.jpg"
+                        alt="Projet de conception d'un réducteur">
+                </div>
 
-    <!-- REMPLACER PAR TON ADRESSE EMAIL -->
-    <a href="mailto:TON-EMAIL@EXEMPLE.COM" class="primary-button">
-        <i class="fa-solid fa-envelope"></i>
-        Me contacter
-    </a>
+                <div class="project-content">
+                    <span class="project-category">Conception mécanique</span>
 
-    <div class="social-links">
+                    <h3>Conception d'un réducteur</h3>
 
-        <!-- REMPLACER PAR TON URL LINKEDIN -->
-        <a href="https://www.linkedin.com/in/TON-PROFIL/"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-linkedin"></i> LinkedIn
-        </a>
+                    <p>
+                        Étude et conception d'un réducteur mécanique
+                        avec modélisation 3D et assemblage sous CATIA V5.
+                    </p>
 
-        <!-- REMPLACER PAR TON URL GITHUB -->
-        <a href="https://github.com/TON-PSEUDO"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-github"></i> GitHub
-        </a>
+                    <div class="project-tags">
+                        <span>CATIA V5</span>
+                        <span>Conception 3D</span>
+                        <span>Dessin technique</span>
+                    </div>
+                </div>
+            </article>
 
+
+            <article class="project-card" id="moteur">
+
+                <!-- IMAGE : images/projects/moteur-thermique.jpg -->
+                <div class="project-image">
+                    <img
+                        src="images/projects/moteur-thermique.jpg"
+                        alt="Projet de moteur thermique">
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Conception mécanique</span>
+
+                    <h3>Étude d'un moteur thermique</h3>
+
+                    <p>
+                        Étude de l'architecture et du fonctionnement
+                        d'un moteur thermique et de ses composants.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Conception</span>
+                        <span>Mécanique</span>
+                        <span>Modélisation</span>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="project-card" id="jesa">
+
+                <!-- IMAGE : images/projects/reseau-jesa.jpg -->
+                <div class="project-image">
+                    <img
+                        src="images/projects/reseau-jesa.jpg"
+                        alt="Réseau de distribution d'eau de mer">
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Projet industriel</span>
+
+                    <h3>Réseau de distribution d'eau de mer</h3>
+
+                    <p>
+                        Conception et dimensionnement d'un réseau
+                        de distribution d'eau de mer pour une
+                        station de dessalement.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>AutoCAD</span>
+                        <span>Caesar II</span>
+                        <span>Dimensionnement</span>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="project-card" id="ipr">
+
+                <!-- IMAGE : images/projects/granular-flow.jpg -->
+                <div class="project-image">
+                    <img
+                        src="images/projects/granular-flow.jpg"
+                        alt="Étude expérimentale des écoulements granulaires">
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Recherche expérimentale</span>
+
+                    <h3>Écoulements granulaires confinés</h3>
+
+                    <p>
+                        Analyse expérimentale des écoulements
+                        granulaires et traitement des données
+                        issues des expériences.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>MATLAB</span>
+                        <span>ImageJ</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
     </div>
-
 </section>
 
 
-<!-- =========================================
-     FOOTER
-========================================= -->
+<!-- CONTACT -->
+<section id="contact" class="section section-dark">
+    <div class="container">
 
-<footer>
-    <p>© 2026 Yahya Abbassi — Portfolio d'ingénierie mécanique</p>
+        <div class="section-header">
+            <p class="eyebrow">ÉCHANGEONS</p>
+            <h2>Contact</h2>
+            <p>
+                Vous souhaitez échanger sur une opportunité
+                professionnelle ou un projet ?
+            </p>
+        </div>
+
+        <div class="contact-links">
+
+            <!-- REMPLACER PAR TON EMAIL -->
+            <a href="mailto:TON-EMAIL@EXEMPLE.COM">
+                <i class="fa-solid fa-envelope"></i>
+                TON-EMAIL@EXEMPLE.COM
+            </a>
+
+            <!-- REMPLACER PAR TON LIEN LINKEDIN -->
+            <a href="https://www.linkedin.com/in/TON-PROFIL/"
+               target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+                LinkedIn
+            </a>
+
+            <!-- REMPLACER PAR TON PSEUDO GITHUB -->
+            <a href="https://github.com/TON-PSEUDO"
+               target="_blank">
+                <i class="fa-brands fa-github"></i>
+                GitHub
+            </a>
+
+        </div>
+    </div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Yahya Abbassi – Portfolio d'ingénieur mécanique</p>
 </footer>
-
 
 </body>
 </html>
