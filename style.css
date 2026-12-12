@@ -1,20 +1,17 @@
 
-/* =========================================
+/* =====================================
    VARIABLES ET BASE
-========================================= */
+===================================== */
 
 :root {
     --navy: #101f33;
     --steel: #24496a;
     --blue: #2878b5;
     --light-blue: #70b8e5;
-
     --background: #e9eef2;
     --white: #ffffff;
-
     --text: #526170;
     --border: #dce3e9;
-
     --shadow: 0 8px 25px rgba(16, 31, 51, 0.08);
 }
 
@@ -36,8 +33,8 @@ body {
 }
 
 a {
-    text-decoration: none;
     color: inherit;
+    text-decoration: none;
 }
 
 img {
@@ -47,7 +44,7 @@ img {
 
 .container {
     width: min(1120px, 90%);
-    margin: auto;
+    margin: 0 auto;
 }
 
 .section {
@@ -64,8 +61,8 @@ img {
 }
 
 .section-header {
-    margin-bottom: 45px;
     text-align: center;
+    margin-bottom: 45px;
 }
 
 .section-header h2 {
@@ -87,13 +84,13 @@ img {
 }
 
 
-/* =========================================
+/* =====================================
    NAVIGATION
-========================================= */
+===================================== */
 
 .header {
-    background: var(--white);
-    box-shadow: 0 2px 12px rgba(16, 31, 51, 0.06);
+    background: var(--navy);
+    border-bottom: 1px solid #ffffff20;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -108,13 +105,13 @@ img {
 }
 
 .logo {
+    color: var(--white);
     font-size: 1.8rem;
     font-weight: 800;
-    color: var(--navy);
 }
 
 .logo span {
-    color: var(--blue);
+    color: var(--light-blue);
 }
 
 .nav-links {
@@ -124,46 +121,45 @@ img {
 }
 
 .nav-links a {
-    color: var(--navy);
+    color: #e5edf5;
     font-size: 0.9rem;
     transition: color 0.2s;
 }
 
 .nav-links a:hover {
-    color: var(--blue);
+    color: var(--light-blue);
 }
 
-.cv-button,
-.primary-button {
+.cv-button {
     background: var(--blue);
     color: var(--white);
-    padding: 12px 20px;
+    padding: 11px 18px;
     border-radius: 6px;
     font-weight: 600;
+    white-space: nowrap;
     transition: background 0.2s;
 }
 
-.cv-button:hover,
-.primary-button:hover {
+.cv-button:hover {
     background: var(--steel);
 }
 
 
-/* =========================================
+/* =====================================
    ACCUEIL
-========================================= */
+===================================== */
 
 .hero {
     background: linear-gradient(120deg, var(--navy), var(--steel));
     color: var(--white);
-    padding: 100px 0;
+    padding: 95px 0;
 }
 
 .hero-content {
     display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-columns: 1.15fr 0.85fr;
     align-items: center;
-    gap: 60px;
+    gap: 55px;
 }
 
 .hero .eyebrow {
@@ -173,7 +169,7 @@ img {
 .hero h1 {
     font-size: clamp(2.5rem, 5vw, 4rem);
     line-height: 1.15;
-    margin: 20px 0;
+    margin: 18px 0;
 }
 
 .hero h1 span {
@@ -181,7 +177,7 @@ img {
 }
 
 .hero-description {
-    max-width: 600px;
+    max-width: 580px;
     color: #dce6ef;
     font-size: 1.05rem;
     line-height: 1.8;
@@ -191,15 +187,30 @@ img {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    margin-top: 30px;
+    margin-top: 28px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.primary-button {
+    background: var(--blue);
+    color: var(--white);
+}
+
+.primary-button:hover {
+    background: #1d6397;
 }
 
 .secondary-button {
     border: 1px solid #ffffff80;
     color: var(--white);
-    padding: 12px 20px;
-    border-radius: 6px;
-    font-weight: 600;
 }
 
 .secondary-button:hover {
@@ -207,49 +218,51 @@ img {
 }
 
 
-/* =========================================
-   DASHBOARD
-========================================= */
+/* =====================================
+   INDICATEURS
+===================================== */
 
 .dashboard {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 15px;
 }
 
 .dashboard-card {
+    min-height: 125px;
+    padding: 22px;
     background: #ffffff12;
-    border: 1px solid #ffffff25;
+    border: 1px solid #ffffff30;
     border-radius: 10px;
-    padding: 25px 20px;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     gap: 8px;
 }
 
-.dashboard-number {
-    font-size: 2rem;
-    font-weight: 700;
+.dashboard-card strong {
     color: var(--light-blue);
+    font-size: 2rem;
+    line-height: 1.2;
 }
 
-.dashboard-card span:last-child {
-    color: #dce6ef;
+.dashboard-card span {
+    color: #e0e8ef;
     font-size: 0.9rem;
 }
 
 
-/* =========================================
+/* =====================================
    PROFIL ET PORTRAIT
-========================================= */
+===================================== */
 
 .profile-layout {
     display: grid;
-    grid-template-columns: 220px 1fr;
+    grid-template-columns: 220px minmax(0, 1fr);
     align-items: center;
     gap: 45px;
     max-width: 950px;
-    margin: auto;
+    margin: 0 auto;
 }
 
 .profile-photo {
@@ -259,6 +272,7 @@ img {
     overflow: hidden;
     border: 5px solid var(--white);
     box-shadow: var(--shadow);
+    background: var(--background);
 }
 
 .profile-photo img {
@@ -280,15 +294,15 @@ img {
 }
 
 
-/* =========================================
+/* =====================================
    EXPERIENCE ET FORMATION
-========================================= */
+===================================== */
 
 .parcours-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 50px;
-    align-items: start;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
 }
 
 .parcours-column {
@@ -313,7 +327,7 @@ img {
 
 .timeline-item {
     border-left: 3px solid var(--blue);
-    padding: 0 0 25px 20px;
+    padding: 0 0 28px 20px;
     margin-left: 5px;
     position: relative;
 }
@@ -357,13 +371,13 @@ img {
 }
 
 
-/* =========================================
+/* =====================================
    COMPETENCES
-========================================= */
+===================================== */
 
 .competences-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -380,7 +394,7 @@ img {
     box-shadow: var(--shadow);
 }
 
-.competence-icon {
+.competence-card > i {
     color: var(--blue);
     font-size: 1.5rem;
     margin-bottom: 15px;
@@ -388,23 +402,23 @@ img {
 
 .competence-card h3 {
     color: var(--navy);
-    margin-bottom: 10px;
     font-size: 1.1rem;
+    margin-bottom: 10px;
 }
 
 .competence-card p {
-    line-height: 1.7;
     font-size: 0.95rem;
+    line-height: 1.7;
 }
 
 
-/* =========================================
+/* =====================================
    LOGICIELS
-========================================= */
+===================================== */
 
 .software-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -422,16 +436,11 @@ img {
     box-shadow: var(--shadow);
 }
 
-.software-icon {
+.software-card img {
     width: 75px;
     height: 75px;
-    margin: 0 auto 15px;
-}
-
-.software-icon img {
-    width: 100%;
-    height: 100%;
     object-fit: contain;
+    margin: 0 auto 15px;
 }
 
 .software-card h3 {
@@ -446,13 +455,13 @@ img {
 }
 
 
-/* =========================================
+/* =====================================
    PROJETS
-========================================= */
+===================================== */
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -521,9 +530,9 @@ img {
 }
 
 
-/* =========================================
+/* =====================================
    CONTACT
-========================================= */
+===================================== */
 
 .section-dark .section-header h2 {
     color: var(--white);
@@ -563,9 +572,9 @@ img {
 }
 
 
-/* =========================================
+/* =====================================
    FOOTER
-========================================= */
+===================================== */
 
 .footer {
     background: #0a1625;
@@ -576,9 +585,9 @@ img {
 }
 
 
-/* =========================================
-   RESPONSIVE - TABLETTES ET MOBILES
-========================================= */
+/* =====================================
+   TABLETTES
+===================================== */
 
 @media (max-width: 900px) {
 
@@ -596,17 +605,26 @@ img {
 
     .hero-content {
         grid-template-columns: 1fr;
+        gap: 35px;
     }
 
-    .parcours-grid {
-        gap: 25px;
+    .hero-text {
+        text-align: center;
     }
 
-    .software-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .hero-description {
+        margin: 0 auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
     }
 }
 
+
+/* =====================================
+   MOBILES
+===================================== */
 
 @media (max-width: 768px) {
 
@@ -632,24 +650,12 @@ img {
         grid-template-columns: 1fr;
     }
 
-    .dashboard {
-        grid-template-columns: repeat(2, 1fr);
+    .software-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .hero {
         padding: 70px 0;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .hero-text {
-        text-align: center;
-    }
-
-    .hero-description {
-        margin: auto;
     }
 
     .section-header h2 {
@@ -669,19 +675,20 @@ img {
     }
 
     .dashboard {
-        grid-template-columns: 1fr 1fr;
+        gap: 10px;
     }
 
     .dashboard-card {
-        padding: 18px 12px;
+        min-height: 105px;
+        padding: 15px 12px;
     }
 
-    .dashboard-number {
+    .dashboard-card strong {
         font-size: 1.6rem;
     }
 
     .software-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .parcours-column {
