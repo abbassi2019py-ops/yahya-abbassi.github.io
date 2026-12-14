@@ -5,18 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio de Yahya Abbassi, ingénieur en conception et simulation mécanique.">
-
-    <title>Yahya Abbassi | Ingénieur mécanique</title>
+    <title>Yahya Abbassi | Ingénieur en conception mécanique</title>
 
     <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
 <header class="header">
     <nav class="navbar container">
         <a href="#accueil" class="logo">YA<span>.</span></a>
@@ -29,13 +25,11 @@
             <a href="#contact">Contact</a>
         </div>
 
-        <a href="documents/cv-yahya-abbassi.pdf"
-           class="cv-button" target="_blank">
+        <a href="documents/cv-yahya-abbassi.pdf" class="cv-button" target="_blank">
             Télécharger CV
         </a>
     </nav>
 </header>
-
 
 <main>
 
@@ -45,7 +39,6 @@
 
         <div class="hero-text">
             <p class="eyebrow">INGÉNIEUR EN CONCEPTION MÉCANIQUE</p>
-
             <h1>Yahya <span>Abbassi</span></h1>
 
             <p class="hero-description">
@@ -55,38 +48,35 @@
             </p>
 
             <div class="hero-buttons">
-                <a href="#projets" class="primary-button">
-                    Découvrir mes projets
-                </a>
-
-                <a href="#contact" class="secondary-button">
-                    Me contacter
-                </a>
+                <a href="#projets" class="primary-button">Découvrir mes projets</a>
+                <a href="#contact" class="secondary-button">Me contacter</a>
             </div>
         </div>
 
         <div class="dashboard">
-
-            <div class="dashboard-card">
+            <a href="#experience" class="dashboard-card">
                 <strong>1,5</strong>
                 <span>Années d'expérience</span>
-            </div>
+                <small>Voir les expériences <i class="fa-solid fa-arrow-right"></i></small>
+            </a>
 
-            <div class="dashboard-card">
+            <a href="#projets" class="dashboard-card">
                 <strong>04</strong>
                 <span>Projets techniques</span>
-            </div>
+                <small>Voir les projets <i class="fa-solid fa-arrow-right"></i></small>
+            </a>
 
-            <div class="dashboard-card">
+            <a href="#competences" class="dashboard-card">
                 <strong>06+</strong>
                 <span>Outils techniques</span>
-            </div>
+                <small>Voir les compétences <i class="fa-solid fa-arrow-right"></i></small>
+            </a>
 
-            <div class="dashboard-card">
+            <a href="#formation" class="dashboard-card">
                 <strong>Bac+5</strong>
                 <span>Formation ingénieur</span>
-            </div>
-
+                <small>Voir les formations <i class="fa-solid fa-arrow-right"></i></small>
+            </a>
         </div>
     </div>
 </section>
@@ -95,14 +85,11 @@
 <!-- PROFIL -->
 <section id="profil" class="section">
     <div class="container">
-
         <div class="profile-layout">
 
             <div class="profile-photo">
-                <!-- Portrait : images/logos/yahya-abbassi.jpg -->
-                <img
-                    src="images/logos/yahya-abbassi.jpg"
-                    alt="Portrait de Yahya Abbassi">
+                <img src="images/logos/yahya-abbassi.jpg"
+                     alt="Portrait de Yahya Abbassi">
             </div>
 
             <div class="profile-content">
@@ -117,10 +104,9 @@
                 </p>
 
                 <p>
-                    Mon parcours combine une expérience en
-                    développement mécanique dans le secteur automobile
-                    et des projets techniques en conception,
-                    simulation et expérimentation.
+                    Mon parcours combine une expérience en développement
+                    mécanique dans le secteur automobile et des projets
+                    techniques en conception, simulation et expérimentation.
                 </p>
             </div>
 
@@ -129,7 +115,7 @@
 </section>
 
 
-<!-- PARCOURS -->
+<!-- EXPERIENCE ET FORMATION -->
 <section id="parcours" class="section section-light">
     <div class="container">
 
@@ -142,73 +128,97 @@
         <div class="parcours-grid">
 
             <!-- EXPERIENCE -->
-            <div class="parcours-column">
-
+            <div class="parcours-column" id="experience">
                 <h3 class="column-title">
                     <i class="fa-solid fa-briefcase"></i>
                     Expérience
                 </h3>
 
-                <div class="timeline-item">
-                    <span class="date">Mars 2026 – Juillet 2026</span>
-                    <h4>Projet de fin d'études – IPR</h4>
-                    <p class="institution">Institut de Physique de Rennes</p>
-                    <p>
-                        Étude expérimentale des écoulements granulaires
-                        confinés entre deux parois.
-                    </p>
-                </div>
+                <a href="experiences/capgemini.html" class="timeline-item timeline-link">
+                    <div class="timeline-logo">
+                        <img src="images/entreprises/capgemini.png" alt="Logo Capgemini">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">Décembre 2023 – Mars 2025</span>
+                        <h4>Chargé de développement mécanique</h4>
+                        <p class="institution">Capgemini Engineering – Stellantis</p>
+                        <p>
+                            Développement et suivi en vie série de composants
+                            de commande de boîte de vitesses automatique.
+                        </p>
+                        <span class="detail-link">Découvrir l'expérience <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
 
-                <div class="timeline-item">
-                    <span class="date">Décembre 2023 – Mars 2025</span>
-                    <h4>Chargé de développement mécanique</h4>
-                    <p class="institution">Capgemini Engineering – Stellantis</p>
-                    <p>
-                        Développement et suivi en vie série de composants
-                        de commande de boîte de vitesses automatique.
-                    </p>
-                </div>
+                <a href="experiences/ipr.html" class="timeline-item timeline-link">
+                    <div class="timeline-logo">
+                        <img src="images/entreprises/ipr.png" alt="Logo Institut de Physique de Rennes">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">Mars 2026 – Juillet 2026</span>
+                        <h4>Projet de fin d'études – IPR</h4>
+                        <p class="institution">Institut de Physique de Rennes</p>
+                        <p>
+                            Étude expérimentale des écoulements granulaires
+                            confinés entre deux parois.
+                        </p>
+                        <span class="detail-link">Découvrir l'expérience <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
 
-                <div class="timeline-item">
-                    <span class="date">Projet de fin d'études</span>
-                    <h4>Projet JESA</h4>
-                    <p class="institution">Réseau de distribution d'eau de mer</p>
-                    <p>
-                        Étude et conception d'un réseau de distribution
-                        pour une station de dessalement.
-                    </p>
-                </div>
-
+                <a href="experiences/jesa.html" class="timeline-item timeline-link">
+                    <div class="timeline-logo">
+                        <img src="images/entreprises/jesa.png" alt="Logo JESA">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">Projet de fin d'études</span>
+                        <h4>Projet JESA</h4>
+                        <p class="institution">Réseau de distribution d'eau de mer</p>
+                        <p>
+                            Étude et conception d'un réseau de distribution
+                            pour une station de dessalement.
+                        </p>
+                        <span class="detail-link">Découvrir le projet <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
             </div>
 
 
             <!-- FORMATION -->
-            <div class="parcours-column">
-
+            <div class="parcours-column" id="formation">
                 <h3 class="column-title">
                     <i class="fa-solid fa-graduation-cap"></i>
                     Formation
                 </h3>
 
-                <div class="timeline-item">
-                    <span class="date">2025 – 2026</span>
-                    <h4>Master 2 Matériaux et Mécanique</h4>
-                    <p class="institution">INSA Rennes – Orientation Conception</p>
-                    <p>
-                        Formation en conception mécanique,
-                        mécanique non linéaire et optimisation.
-                    </p>
-                </div>
+                <a href="formations/insa-rennes.html" class="timeline-item timeline-link">
+                    <div class="timeline-logo">
+                        <img src="images/formations/insa-rennes.png" alt="Logo INSA Rennes">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2025 – 2026</span>
+                        <h4>Master 2 Matériaux et Mécanique</h4>
+                        <p class="institution">INSA Rennes – Orientation Conception</p>
+                        <p>
+                            Formation en conception mécanique,
+                            mécanique non linéaire et optimisation.
+                        </p>
+                        <span class="detail-link">Découvrir la formation <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
 
-                <div class="timeline-item">
-                    <span class="date">2020 – 2023</span>
-                    <h4>Diplôme d'ingénieur</h4>
-                    <p class="institution">ENSEM Casablanca</p>
-                    <p>
-                        Ingénieur en conception et simulation mécanique.
-                    </p>
-                </div>
-
+                <a href="formations/ensem.html" class="timeline-item timeline-link">
+                    <div class="timeline-logo">
+                        <img src="images/formations/ensem.png" alt="Logo ENSEM Casablanca">
+                    </div>
+                    <div class="timeline-content">
+                        <span class="date">2020 – 2023</span>
+                        <h4>Diplôme d'ingénieur</h4>
+                        <p class="institution">ENSEM Casablanca</p>
+                        <p>Ingénieur en conception et simulation mécanique.</p>
+                        <span class="detail-link">Découvrir la formation <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
             </div>
 
         </div>
@@ -231,25 +241,25 @@
             <div class="competence-card">
                 <i class="fa-solid fa-drafting-compass"></i>
                 <h3>Conception mécanique</h3>
-                <p>CATIA V5/V6, SolidWorks, AutoCAD 2D</p>
+                <p>CATIA V5/V6, SolidWorks, AutoCAD 2D.</p>
             </div>
 
             <div class="competence-card">
                 <i class="fa-solid fa-gears"></i>
                 <h3>Simulation numérique</h3>
-                <p>Abaqus, Cast3M, Robot Structural Analysis</p>
+                <p>Abaqus, Cast3M, Robot Structural Analysis.</p>
             </div>
 
             <div class="competence-card">
                 <i class="fa-solid fa-code"></i>
                 <h3>Programmation et traitement</h3>
-                <p>Python, MATLAB, NumPy, Pandas, SciPy</p>
+                <p>Python, MATLAB, NumPy, Pandas, SciPy.</p>
             </div>
 
             <div class="competence-card">
                 <i class="fa-solid fa-industry"></i>
-                <h3>Méthodes et industrialisation</h3>
-                <p>AMDEC, APQP, PPAP, PLM, processus ECR/ECO</p>
+                <h3>Développement produit et qualité</h3>
+                <p>PLM, ECR/ECO, APQP, PPAP, AMDEC.</p>
             </div>
 
             <div class="competence-card">
@@ -272,43 +282,43 @@
 
         <div class="section-header">
             <p class="eyebrow">ENVIRONNEMENT TECHNIQUE</p>
-            <h2>Logiciels</h2>
-            <p>Outils utilisés dans mes projets techniques.</p>
+            <h2>Outils techniques</h2>
+            <p>Quelques outils utilisés dans mes projets.</p>
         </div>
 
         <div class="software-grid">
 
-            <a href="#reducteur" class="software-card">
+            <a href="projets/reducteur.html" class="software-card">
                 <img src="images/logos/catia.png" alt="CATIA">
                 <h3>CATIA V5/V6</h3>
                 <span>Conception 3D</span>
             </a>
 
-            <a href="#moteur" class="software-card">
+            <a href="projets/moteur-thermique.html" class="software-card">
                 <img src="images/logos/solidworks.png" alt="SolidWorks">
                 <h3>SolidWorks</h3>
                 <span>Conception mécanique</span>
             </a>
 
-            <a href="#jesa" class="software-card">
+            <a href="experiences/jesa.html" class="software-card">
                 <img src="images/logos/autocad.png" alt="AutoCAD">
                 <h3>AutoCAD</h3>
                 <span>Dessin 2D</span>
             </a>
 
-            <a href="#reducteur" class="software-card">
+            <a href="projets/reducteur.html" class="software-card">
                 <img src="images/logos/abaqus.png" alt="Abaqus">
                 <h3>Abaqus</h3>
                 <span>Simulation numérique</span>
             </a>
 
-            <a href="#ipr" class="software-card">
+            <a href="experiences/ipr.html" class="software-card">
                 <img src="images/logos/python.png" alt="Python">
                 <h3>Python</h3>
                 <span>Traitement de données</span>
             </a>
 
-            <a href="#ipr" class="software-card">
+            <a href="experiences/ipr.html" class="software-card">
                 <img src="images/logos/matlab.png" alt="MATLAB">
                 <h3>MATLAB</h3>
                 <span>Analyse de données</span>
@@ -331,36 +341,30 @@
 
         <div class="projects-grid">
 
-            <article class="project-card" id="reducteur">
-                <!-- Image : images/projects/reducteur-catia.jpg -->
+            <a href="projets/reducteur.html" class="project-card">
                 <div class="project-image">
-                    <img src="images/projects/reducteur-catia.jpg"
-                         alt="Projet de conception d'un réducteur">
+                    <img src="images/projects/reducteur-catia.jpg" alt="Projet de réducteur">
                 </div>
-
                 <div class="project-content">
                     <span class="project-category">Conception mécanique</span>
                     <h3>Conception d'un réducteur</h3>
                     <p>
-                        Étude et conception d'un réducteur mécanique
-                        avec modélisation 3D et assemblage sous CATIA V5.
+                        Étude et conception d'un réducteur mécanique,
+                        modélisation 3D et assemblage sous CATIA V5.
                     </p>
                     <div class="project-tags">
                         <span>CATIA V5</span>
                         <span>Conception 3D</span>
                         <span>Dessin technique</span>
                     </div>
+                    <span class="detail-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
-            </article>
+            </a>
 
-
-            <article class="project-card" id="moteur">
-                <!-- Image : images/projects/moteur-thermique.jpg -->
+            <a href="projets/moteur-thermique.html" class="project-card">
                 <div class="project-image">
-                    <img src="images/projects/moteur-thermique.jpg"
-                         alt="Projet de moteur thermique">
+                    <img src="images/projects/moteur-thermique.jpg" alt="Projet de moteur thermique">
                 </div>
-
                 <div class="project-content">
                     <span class="project-category">Conception mécanique</span>
                     <h3>Étude d'un moteur thermique</h3>
@@ -373,55 +377,49 @@
                         <span>Mécanique</span>
                         <span>Modélisation</span>
                     </div>
+                    <span class="detail-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
-            </article>
+            </a>
 
-
-            <article class="project-card" id="jesa">
-                <!-- Image : images/projects/reseau-jesa.jpg -->
+            <a href="experiences/jesa.html" class="project-card">
                 <div class="project-image">
-                    <img src="images/projects/reseau-jesa.jpg"
-                         alt="Réseau de distribution d'eau de mer">
+                    <img src="images/projects/reseau-jesa.jpg" alt="Réseau de distribution d'eau de mer">
                 </div>
-
                 <div class="project-content">
                     <span class="project-category">Projet industriel</span>
                     <h3>Réseau de distribution d'eau de mer</h3>
                     <p>
                         Conception et dimensionnement d'un réseau
-                        de distribution d'eau de mer pour une
-                        station de dessalement.
+                        pour une station de dessalement.
                     </p>
                     <div class="project-tags">
                         <span>AutoCAD</span>
                         <span>Caesar II</span>
                         <span>Dimensionnement</span>
                     </div>
+                    <span class="detail-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
-            </article>
+            </a>
 
-
-            <article class="project-card" id="ipr">
-                <!-- Image : images/projects/granular-flow.jpg -->
+            <a href="experiences/ipr.html" class="project-card">
                 <div class="project-image">
-                    <img src="images/projects/granular-flow.jpg"
-                         alt="Étude expérimentale des écoulements granulaires">
+                    <img src="images/projects/granular-flow.jpg" alt="Écoulements granulaires">
                 </div>
-
                 <div class="project-content">
                     <span class="project-category">Recherche expérimentale</span>
                     <h3>Écoulements granulaires confinés</h3>
                     <p>
                         Analyse expérimentale des écoulements granulaires
-                        et traitement des données issues des expériences.
+                        et traitement des données.
                     </p>
                     <div class="project-tags">
                         <span>Python</span>
                         <span>MATLAB</span>
                         <span>ImageJ</span>
                     </div>
+                    <span class="detail-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
-            </article>
+            </a>
 
         </div>
     </div>
@@ -442,33 +440,27 @@
         </div>
 
         <div class="contact-links">
-
-            <!-- Remplacer par ton adresse e-mail -->
             <a href="mailto:TON-EMAIL@EXEMPLE.COM">
                 <i class="fa-solid fa-envelope"></i>
                 TON-EMAIL@EXEMPLE.COM
             </a>
 
-            <!-- Remplacer par ton profil LinkedIn -->
             <a href="https://www.linkedin.com/in/TON-PROFIL/"
                target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-linkedin"></i>
                 LinkedIn
             </a>
 
-            <!-- Remplacer par ton profil GitHub -->
             <a href="https://github.com/TON-PSEUDO"
                target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-github"></i>
                 GitHub
             </a>
-
         </div>
     </div>
 </section>
 
 </main>
-
 
 <footer class="footer">
     <p>© 2026 Yahya Abbassi – Portfolio d'ingénieur mécanique</p>
