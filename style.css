@@ -1365,14 +1365,18 @@ img {
 
 }
 
+
 /* =========================================
    PAGE EXPERIENCE - CAPGEMINI
-   Styles isolés pour ne pas modifier l'accueil
 ========================================= */
 
 .experience-page {
     background: #ffffff;
     color: #526170;
+}
+
+.experience-page * {
+    box-sizing: border-box;
 }
 
 .exp-container {
@@ -1402,6 +1406,7 @@ img {
     color: white;
     font-size: 1.8rem;
     font-weight: 800;
+    text-decoration: none;
 }
 
 .exp-logo span {
@@ -1416,6 +1421,7 @@ img {
 .exp-nav a {
     color: #e5edf5;
     font-size: 0.9rem;
+    text-decoration: none;
 }
 
 .exp-nav a:hover {
@@ -1428,6 +1434,7 @@ img {
     padding: 10px 16px;
     border-radius: 6px;
     font-weight: 600;
+    text-decoration: none;
 }
 
 /* HERO */
@@ -1443,6 +1450,7 @@ img {
     color: #c8d9e8;
     font-size: 0.9rem;
     margin-bottom: 45px;
+    text-decoration: none;
 }
 
 .exp-back:hover {
@@ -1466,8 +1474,7 @@ img {
     margin-bottom: 15px;
 }
 
-.exp-hero .exp-eyebrow,
-.exp-results .exp-eyebrow {
+.exp-hero .exp-eyebrow {
     color: #70b8e5;
 }
 
@@ -1475,7 +1482,7 @@ img {
     color: white;
     font-size: clamp(2.7rem, 5vw, 4.3rem);
     line-height: 1.08;
-    margin-bottom: 22px;
+    margin: 0 0 22px;
 }
 
 .exp-hero-text h1 span {
@@ -1485,7 +1492,7 @@ img {
 .exp-hero-text h2 {
     color: white;
     font-size: 1.45rem;
-    margin-bottom: 12px;
+    margin: 0 0 12px;
 }
 
 .exp-subtitle {
@@ -1516,6 +1523,7 @@ img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
 }
 
 .exp-image-placeholder {
@@ -1530,8 +1538,7 @@ img {
     padding: 25px;
     text-align: center;
     color: #dce6ef;
-    background:
-        linear-gradient(135deg, #24496a, #101f33);
+    background: linear-gradient(135deg, #24496a, #101f33);
 }
 
 .exp-image-placeholder span {
@@ -1608,33 +1615,34 @@ img {
 .exp-section-heading h2 {
     color: #101f33;
     font-size: clamp(1.8rem, 3vw, 2.4rem);
-    margin-bottom: 10px;
+    margin: 0 0 10px;
 }
 
 .exp-section-heading > p {
     color: #526170;
     max-width: 650px;
+    line-height: 1.7;
 }
 
-/* CONTEXTE */
+/* PRESENTATION DE LA MISSION */
 
-.exp-context-grid {
+.exp-intro-grid {
     display: grid;
     grid-template-columns: 1.1fr 0.9fr;
     gap: 50px;
     align-items: start;
 }
 
-.exp-context-text p {
+.exp-intro-text p {
     line-height: 1.9;
-    margin-bottom: 18px;
+    margin: 0 0 18px;
 }
 
-.exp-context-text strong {
+.exp-intro-text strong {
     color: #101f33;
 }
 
-.exp-context-card {
+.exp-info-card {
     padding: 28px;
     background: white;
     border: 1px solid #dce3e9;
@@ -1642,45 +1650,50 @@ img {
     box-shadow: 0 8px 25px rgba(16, 31, 51, 0.06);
 }
 
-.exp-card-label {
-    display: inline-block;
-    color: #2878b5;
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    margin-bottom: 18px;
+.exp-info-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #e5eaf0;
 }
 
-.exp-context-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 15px;
-    padding: 17px 0;
-    border-top: 1px solid #dce3e9;
+.exp-info-item:first-child {
+    padding-top: 0;
 }
 
-.exp-context-number {
-    color: #2878b5;
-    font-weight: 800;
-    font-size: 1.1rem;
+.exp-info-item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
 }
 
-.exp-context-item strong,
-.exp-context-item small {
+.exp-info-item span {
     display: block;
+    color: #2878b5;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 6px;
 }
 
-.exp-context-item strong {
+.exp-info-item strong {
+    display: block;
     color: #101f33;
-    margin-bottom: 4px;
+    font-size: 0.95rem;
 }
 
-.exp-context-item small {
-    color: #526170;
-    line-height: 1.5;
+/* PERIMETRE TECHNIQUE */
+
+.exp-perimeter {
+    margin-top: 65px;
 }
 
-/* PRODUITS */
+.exp-perimeter-heading {
+    margin-bottom: 25px;
+}
+
+.exp-perimeter-heading h3 {
+    color: #101f33;
+    font-size: 1.5rem;
+    margin: 0;
+}
 
 .exp-products-grid {
     display: grid;
@@ -1704,9 +1717,11 @@ img {
 .exp-product-image {
     height: 245px;
     background: #18334e;
+    overflow: hidden;
 }
 
 .exp-product-image img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -1725,104 +1740,143 @@ img {
 .exp-product-content p {
     line-height: 1.75;
     font-size: 0.94rem;
+    margin: 0;
 }
 
 /* MISSIONS */
 
-.exp-missions-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
+.exp-missions {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
 }
 
 .exp-mission-card {
-    display: flex;
-    gap: 20px;
-    padding: 25px;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
     background: white;
     border: 1px solid #dce3e9;
-    border-radius: 9px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(16, 31, 51, 0.04);
 }
 
-.exp-mission-wide {
-    grid-column: 1 / -1;
+.exp-mission-visual {
+    min-height: 340px;
+    position: relative;
+    background: #18334e;
+    overflow: hidden;
 }
 
-.exp-mission-number {
-    flex: 0 0 42px;
-    color: #2878b5;
-    font-size: 1.4rem;
-    font-weight: 800;
-}
-
-.exp-mission-card h3 {
-    color: #101f33;
-    font-size: 1.05rem;
-    margin-bottom: 9px;
-}
-
-.exp-mission-card p {
-    font-size: 0.92rem;
-    line-height: 1.75;
-}
-
-/* PROCESSUS */
-
-.exp-process {
-    display: flex;
-    align-items: stretch;
-    justify-content: center;
-    gap: 14px;
-}
-
-.exp-process-step {
-    flex: 1;
-    max-width: 290px;
-    padding: 25px 18px;
-    background: white;
-    border: 1px solid #dce3e9;
-    border-radius: 9px;
-    text-align: center;
-}
-
-.exp-process-step > span {
+.exp-mission-visual img {
     display: block;
-    color: #2878b5;
-    font-size: 1.5rem;
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    object-fit: cover;
+}
+
+.exp-mission-index {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #2878b5;
+    color: white;
     font-weight: 800;
+}
+
+.exp-mission-content {
+    padding: 32px;
+}
+
+.exp-card-label {
+    display: inline-block;
+    color: #2878b5;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
     margin-bottom: 12px;
 }
 
-.exp-process-step strong,
-.exp-process-step small {
+.exp-mission-content h3 {
+    color: #101f33;
+    font-size: 1.5rem;
+    margin: 0 0 15px;
+}
+
+.exp-mission-content > p {
+    line-height: 1.8;
+    margin: 0 0 20px;
+}
+
+.exp-mission-content ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.exp-mission-content li {
+    padding: 5px 0;
+    line-height: 1.6;
+    font-size: 0.92rem;
+}
+
+.exp-mission-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+}
+
+.exp-mission-tags span {
+    background: #edf4f9;
+    color: #24496a;
+    padding: 7px 11px;
+    border-radius: 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+/* RESULTAT MISSION 2 */
+
+.exp-result-highlight {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 20px;
+    margin-top: 25px;
+    background: #edf4f9;
+    border-left: 4px solid #2878b5;
+    border-radius: 5px;
+}
+
+.exp-result-highlight strong {
+    color: #2878b5;
+    font-size: 2.4rem;
+    line-height: 1;
+}
+
+.exp-result-highlight span,
+.exp-result-highlight small {
     display: block;
 }
 
-.exp-process-step strong {
+.exp-result-highlight span {
     color: #101f33;
-    font-size: 1.1rem;
-    margin-bottom: 8px;
-}
-
-.exp-process-step small {
-    line-height: 1.5;
-}
-
-.exp-process-arrow {
-    align-self: center;
-    color: #2878b5;
-    font-size: 1.6rem;
     font-weight: 700;
 }
 
-.exp-process-note {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 0.85rem;
-    color: #526170;
+.exp-result-highlight small {
+    color: #738096;
+    margin-top: 4px;
 }
 
-/* OUTILS */
+/* OUTILS ET METHODES */
 
 .exp-tools-grid {
     display: grid;
@@ -1861,84 +1915,125 @@ img {
 .exp-tool-card h3 {
     color: #101f33;
     font-size: 1rem;
-    margin-bottom: 8px;
+    margin: 0 0 8px;
 }
 
 .exp-tool-card p {
     font-size: 0.85rem;
     line-height: 1.6;
+    margin: 0;
 }
 
-/* RESULTATS */
+/* PROCESSUS PLM */
 
-.exp-results {
-    padding: 70px 0;
-    background: linear-gradient(120deg, #101f33, #24496a);
-    color: white;
-}
-
-.exp-results-grid {
-    display: grid;
-    grid-template-columns: 1fr 0.65fr;
-    align-items: center;
-    gap: 50px;
-}
-
-.exp-results h2 {
-    color: white;
-    font-size: clamp(1.8rem, 3vw, 2.4rem);
-    margin-bottom: 15px;
-}
-
-.exp-results p {
-    color: #dce6ef;
-    line-height: 1.8;
-    max-width: 600px;
-}
-
-.exp-result-number {
+.exp-process-card {
+    margin-top: 35px;
     padding: 30px;
-    text-align: center;
-    border: 1px solid #ffffff40;
+    background: #f5f8fa;
+    border: 1px solid #dce3e9;
     border-radius: 10px;
-    background: #ffffff10;
 }
 
-.exp-result-number strong {
+.exp-process-card h3 {
+    color: #101f33;
+    font-size: 1.35rem;
+    margin: 0 0 8px;
+}
+
+.exp-process-card > div:first-child > p {
+    line-height: 1.7;
+    margin: 0;
+}
+
+.exp-process {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.exp-process-step {
+    flex: 1;
+    max-width: 290px;
+    padding: 22px 15px;
+    background: white;
+    border: 1px solid #dce3e9;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.exp-process-step > span {
     display: block;
-    color: #70b8e5;
-    font-size: 4rem;
-    line-height: 1.1;
+    color: #2878b5;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
 }
 
-.exp-result-number span,
-.exp-result-number small {
+.exp-process-step strong,
+.exp-process-step small {
     display: block;
-    color: #e5edf5;
-    margin-top: 10px;
 }
 
-.exp-result-number small {
-    font-size: 0.8rem;
-    color: #aebfce;
+.exp-process-step strong {
+    color: #101f33;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.exp-process-step small {
+    line-height: 1.5;
+}
+
+.exp-process-arrow {
+    align-self: center;
+    color: #2878b5;
+    font-size: 1.6rem;
+    font-weight: 700;
 }
 
 /* COMPETENCES */
 
-.exp-skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+.exp-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
 }
 
-.exp-skills span {
-    padding: 11px 16px;
+.exp-skill-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px;
+    background: white;
     border: 1px solid #dce3e9;
-    border-radius: 5px;
-    background: #f5f8fa;
-    color: #24496a;
+    border-radius: 9px;
+}
+
+.exp-skill-icon {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9eef2;
+    color: #2878b5;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+.exp-skill-card h3 {
+    color: #101f33;
+    font-size: 1rem;
+    margin: 0 0 7px;
+}
+
+.exp-skill-card p {
     font-size: 0.9rem;
-    font-weight: 600;
+    line-height: 1.6;
+    margin: 0;
 }
 
 /* FOOTER */
@@ -1955,18 +2050,20 @@ img {
     color: #70b8e5;
     margin-bottom: 12px;
     font-weight: 600;
+    text-decoration: none;
 }
 
 .exp-footer p {
     font-size: 0.82rem;
+    margin: 0;
 }
 
 /* RESPONSIVE */
 
 @media (max-width: 900px) {
+
     .exp-hero-grid,
-    .exp-context-grid,
-    .exp-results-grid {
+    .exp-intro-grid {
         grid-template-columns: 1fr;
     }
 
@@ -1979,12 +2076,26 @@ img {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .exp-mission-card {
+        grid-template-columns: 1fr;
+    }
+
+    .exp-mission-visual {
+        min-height: 260px;
+        height: 260px;
+    }
+
+    .exp-mission-visual img {
+        min-height: 260px;
+    }
+
     .exp-nav {
         gap: 14px;
     }
 }
 
 @media (max-width: 650px) {
+
     .exp-navbar {
         flex-wrap: wrap;
         justify-content: center;
@@ -2037,12 +2148,12 @@ img {
     }
 
     .exp-products-grid,
-    .exp-missions-grid {
+    .exp-skills-grid {
         grid-template-columns: 1fr;
     }
 
-    .exp-mission-wide {
-        grid-column: auto;
+    .exp-mission-content {
+        padding: 24px;
     }
 
     .exp-process {
@@ -2062,19 +2173,24 @@ img {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .exp-results {
-        padding: 55px 0;
+    .exp-process-card {
+        padding: 22px;
     }
 }
 
 @media (max-width: 400px) {
+
     .exp-tools-grid {
         grid-template-columns: 1fr;
     }
 
-    .exp-mission-card {
-        padding: 20px 16px;
-        gap: 12px;
+    .exp-mission-content {
+        padding: 20px;
+    }
+
+    .exp-result-highlight {
+        align-items: flex-start;
+        flex-direction: column;
     }
 }
 
