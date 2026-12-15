@@ -1236,11 +1236,13 @@ img {
 
 .academic-gallery {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
 }
 
 .academic-card {
+    display: flex;
+    flex-direction: column;
     background: white;
     border: 1px solid #e5eaf0;
     border-radius: 13px;
@@ -1248,11 +1250,21 @@ img {
 }
 
 .academic-image {
+    width: 100%;
     height: 220px;
+    flex-shrink: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     background: linear-gradient(135deg, #dce7f1, #a9bfd4);
+    overflow: hidden;
+}
+
+.academic-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .academic-image span {
@@ -1263,31 +1275,23 @@ img {
 }
 
 .academic-card-content {
-    padding: 22px;
+    position: relative;
+    flex: 1;
+    padding: 25px;
+    background: white;
 }
 
 .academic-card-content h3 {
     color: #1d3858;
     font-size: 17px;
+    margin: 0 0 12px;
 }
 
 .academic-card-content p {
     color: #738096;
     line-height: 1.7;
     font-size: 13px;
-}
-.academic-card-content {
-    padding: 25px;
-    position: relative;
-    background: white;
-}
-
-.academic-card-content h3 {
-    margin-bottom: 12px;
-}
-
-.academic-card-content p {
-    margin-top: 0;
+    margin: 0;
 }
 
 /* FOOTER */
